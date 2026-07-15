@@ -6,12 +6,12 @@
   },
   {
     "name": "قناة النجف",
-    "icon": "https://raw.githubusercontent.com/alshaaer-tv/streams/main/logos/alnajaf.png",
+    "icon": "https://github.com/sajjadabuwatan/alshaaer-tv/blob/main/logo_najaf.png?raw=true",
     "streamUrl": "https://alshoor-tv.myvnc.com/stream1/index.m3u8"
   },
   {
     "name": "قناة الشور",
-    "icon": "https://raw.githubusercontent.com/alshaaer-tv/streams/main/logos/alshoor.png",
+    "icon": "https://github.com/sajjadabuwatan/alshaaer-tv/blob/main/logo_shoor.png?raw=true",
     "streamUrl": "https://alshoor-tv.myvnc.com/stream1/index.m3u8"
   }
 ]
